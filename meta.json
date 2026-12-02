@@ -2,7 +2,7 @@
   "version": "0.0.0",
   "repository": "https://github.com/djalbat/continuity",
   "dependencies": {
-    "topology": "1.0",
-    "functions": "2.0"
+    "topology": "0.0",
+    "functions": "0.0"
   }
 }
